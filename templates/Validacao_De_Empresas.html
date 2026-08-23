@@ -1,61 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Validação de Empresas Éticas </title>
+    <title>Empresas Éticas | Bridge Connect</title>
     <link rel="stylesheet" href="/static/style_Valificacao_De_Empresa.css">
+    <link rel="stylesheet" href="/static/global.css">
 </head>
 
-<body>
-    <header>
-        <img src="/static/img/Spring_20250724_073124_0000.png" alt="Logo">
-        <div class="links">
-            <a href="#Assistencia_Legal">Assistência Legal Multilíngue</a>
-            <a href="#Portal_De_Ajuda">Portal de Ajuda Humanitária(ONG'S)</a>
-            <a href="#Validacao_De_Empresas">Validação de Empresas Éticas</a>
-            <a href="#Quem_Somos">Quem somos ?</a>
-        </div>
-
-        <div class="botoes">
-            <a href="/cadastro/usuario" target="_blank"><button class="criarconta">CRIAR CONTA</button></a>
-            <a href="login.html" target="_blank"><button class="entrar">ENTRAR</button></a>
-        </div>
-
+<body class="service-page empresas-page">
+    <header class="app-header">
+        <a class="brand" href="/" aria-label="Bridge Connect - início"><img src="/static/img/Spring_20250724_073124_0000.png" alt="Logo Bridge Connect"><span>Bridge Connect</span></a>
+        <nav class="top-nav" aria-label="Navegação principal"><a href="/">Página Principal</a><a href="/assistencia">Assistência Legal</a><a href="/portal/help">Ajuda Humanitária</a></nav>
+        <div class="header-actions"><a class="header-login" href="/login">Entrar</a><a class="header-signup" href="/cadastro/usuario">Criar conta</a></div>
     </header>
-
-    <aside>
-        <section id="SaibaMais_ValidacaoDeEmpresas">
-            <h2><strong>Importância :</strong> <br>Combate a exploração no trabalho, garantindo que oportunidades
-                <br>oferecidas respeitem os direitos humanos e trabalhistas. <br>
-                <strong>Funcionamento :</strong><br> Avalia e classifica empregadores com <br>
-                base em critérios como contratos formais, condições de trabalho, pagamento justo e <br>
-                ausência de discriminação. Pode cruzar dados públicos, relatos de trabalhadores e certificações de boas
-                práticas
-            </h2>
-            <button id="CadastroEmpresas" onclick="">Cadastrar Empresas</button>
-            <button id="lista" onclick="">Ver Empresas</button>
-            <button id="Voltar" onclick="">Voltar para página inicial</button>
-        </section>
-    </aside>
-
-    <footer>
-        <h3>Responsáveis</h3><br>
-        <ul>Front-end
-            <li>Pedro Benício Caravlho de Lima <br>
-                Cavalcanti de Oliveira</li>
-            <li>Beatriz Carneiro de Lima</li>
-        </ul>
-        <ul>Back-end
-            <li>Amy Orquídea Baia Junqueira</li>
-        </ul>
-        <ul>Designers
-            <li>Maria Eduarda de Souza Silva</li>
-            <li>Sara de Lima e Silva</li>
-        </ul>
-    </footer>
+    <main class="service-main">
+        <section class="service-hero service-hero--yellow" aria-labelledby="empresas-title"><div><p class="eyebrow">Trabalho com respeito</p><h1 id="empresas-title">Validação de Empresas Éticas</h1><p>Encontre oportunidades em organizações que valorizam direitos humanos, inclusão e trabalho digno.</p></div><div class="service-symbol" aria-hidden="true">✓</div></section>
+        <section id="SaibaMais_ValidacaoDeEmpresas" class="service-content" aria-labelledby="empresas-details"><div class="service-copy"><p class="eyebrow">Escolhas conscientes</p><h2 id="empresas-details">Mais transparência para trabalhar melhor.</h2><p><strong>Importância:</strong> combate a exploração no trabalho, garantindo oportunidades que respeitem direitos humanos e trabalhistas.</p><p><strong>Funcionamento:</strong> avalia empregadores por contratos formais, condições de trabalho, pagamento justo, ausência de discriminação, relatos e boas práticas.</p></div><div class="service-actions"><button id="CadastroEmpresas" type="button">Cadastrar empresas <span aria-hidden="true">&rarr;</span></button><button id="lista" type="button">Ver empresas <span aria-hidden="true">&rarr;</span></button><button id="Voltar" type="button" class="secondary-action">Voltar para página principal</button></div></section>
+    </main>
+    <nav class="app-dock" aria-label="Atalhos da plataforma"><a class="dock-item" href="/"><span aria-hidden="true">⌂</span><small>Início</small></a><a class="dock-item" href="/assistencia"><span aria-hidden="true">⚖</span><small>Justiça</small></a><a class="dock-item" href="/portal/help"><span aria-hidden="true">♡</span><small>Ajuda</small></a><a class="dock-item dock-item--active" href="/empresas"><span aria-hidden="true">✓</span><small>Trabalho</small></a></nav>
+    <footer class="service-footer"><p class="eyebrow">Bridge Connect</p><h2>Conexões que transformam</h2></footer>
     <script src="/static/script_Validacao_De_Empresas.js"></script>
+    <script src="/static/theme.js"></script>
 </body>
 
 </html>

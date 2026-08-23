@@ -68,6 +68,7 @@ with app.app_context():
     db.create_all()
     
 @app.route('/', methods=['GET'])
+@app.route('/pagina-principal', methods=['GET'])
 def index():
     return render_template('Pagina_Principal.html')
 
@@ -82,6 +83,18 @@ def portalAjuda():
 @app.route('/empresas', methods=['GET'])
 def empresasArea():
     return render_template('Validacao_De_Empresas.html')
+
+@app.route('/login', methods=['GET', 'POST'])
+def login():
+    if request.method == 'POST':
+        email = request.form['email']
+        senha = request.form['senha']
+        usuario = Usuarios.query.filter_by(email=email, senha=senha).first()
+        advogado = Advogados.query.filter_by(email=email, senha=senha).first()
+        if usuario or advogado:
+            return redirect('/')
+        return render_template('login.html', erro='E-mail ou senha inválidos.')
+    return render_template('login.html')
 
 @app.route('/cadastro/usuario', methods=['GET', 'POST'])
 def cadastroUsuario():

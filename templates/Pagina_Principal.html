@@ -1,125 +1,83 @@
+{% from "_components.html" import feature_card, site_footer %}
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bridge Connect</title>
-    <link rel="stylesheet" href="/static/style_Pagina_Principal.css" />
-  </head>
-  <body>
-    <header>
-      <img src="/static/img/Spring_20250724_073124_0000.png" alt="Logo" />
-      <div class="links">
-        <a href="#Assistencia_Legal">Assistência Legal Multilíngue</a>
-        <a href="#Portal_De_Ajuda">Portal de Ajuda Humanitária(ONG'S)</a>
-        <a href="#Validacao_De_Empresas">Validação de Empresas Éticas</a>
-        <a href="#Quem_Somos">Quem somos ?</a>
-      </div>
-
-      <div class="botoes">
-        <a href="/cadastro/usuario" target="_blank"
-          ><button class="criarconta">CRIAR CONTA</button></a
-        >
-        <a href="login.html" target="_blank"
-          ><button class="entrar">ENTRAR</button></a
-        >
-      </div>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bridge Connect: acesso a justiça, apoio humanitário e oportunidades éticas.">
+    <title>Bridge Connect | Conexões que transformam</title>
+    <link rel="stylesheet" href="/static/style_Pagina_Principal.css">
+    <link rel="stylesheet" href="/static/global.css?v=20260823">
+</head>
+<body class="pagina-principal">
+    <header class="app-header">
+        <a class="brand" href="/" aria-label="Bridge Connect - início">
+            <img src="/static/img/Spring_20250724_073124_0000.png" alt="Logo Bridge Connect">
+            <span>Bridge Connect</span>
+        </a>
+        <nav class="top-nav" aria-label="Navegação principal">
+            <a href="/">Página Principal</a>
+            <a href="#Portal_De_Ajuda">Ajuda Humanitária</a>
+            <a href="#Validacao_De_Empresas">Empresas Éticas</a>
+            <a href="#Quem_Somos">Quem somos</a>
+        </nav>
+        <div class="header-actions">
+            <a class="header-login" href="/login">Entrar</a>
+            <a class="header-signup" href="/cadastro/usuario">Criar conta</a>
+        </div>
     </header>
 
-    <nav></nav>
-    <aside>
-      <section id="Assistencia_Legal">
-        <h2>
-          <strong>Assistência Legal Multilíngue</strong><br />
-          <strong>Intuito:</strong><br />
-          Democratizar o acesso à justiça eliminando barreiras <br />
-          linguísticas e tornando a orientação jurídica acessível a todos,
-          independente do <br />
-          idioma ou origem cultural. Queremos que cada pessoa compreenda seus
-          direitos <br />
-          e saiba como protegê-los. <br />
-        </h2>
-        <button id="assistencia_legal" onclick="">Saiba Mais</button>
-      </section>
+    <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">Uma ponte para novas possibilidades</p>
+                <h1 id="hero-title">Conexões que tornam o caminho mais justo.</h1>
+                <p class="hero-description">Encontre orientação, apoio e oportunidades em um só lugar, com informação acessível para todos.</p>
+                <a class="hero-action" href="#Assistencia_Legal">Explorar a plataforma <span aria-hidden="true">&darr;</span></a>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <img src="/static/img/Spring_20250724_073124_0000.png" alt="">
+                <span class="art-dot art-dot--one"></span>
+                <span class="art-dot art-dot--two"></span>
+                <span class="art-note">3 caminhos<br>para avançar</span>
+            </div>
+        </section>
 
-      <section id="Portal_De_Ajuda">
-        <h2>
-          <strong>Portal de Ajuda Humanitária</strong><br />
-          <strong>Intuito:</strong><br />
-          Criar uma rede de solidariedade eficiente, conectando <br />
-          rapidamente quem precisa de ajuda com organizações que podem oferecer
-          suporte <br />
-          adequado. Nosso objetivo é otimizar recursos sociais e garantir que
-          nenhuma pessoa fique <br />desamparada por falta de informação. <br />
-        </h2>
-        <button
-          id="portal_de_ajuda" onclick="">Saiba Mais</button>
-      </section>
+        <section class="section-heading" aria-labelledby="services-title">
+            <div>
+                <p class="eyebrow">Escolha seu próximo passo</p>
+                <h2 id="services-title">Apoio pensado para a vida real.</h2>
+            </div>
+            <p>Três frentes para aproximar pessoas, organizações e oportunidades.</p>
+        </section>
 
-      <section id="Validacao_De_Empresas">
-        <h2>
-          <strong>Validação de Empresas Éticas</strong><br />
-          <strong>Intuito:</strong><br />
-          Transformar o mercado de trabalho promovendo empresas <br />
-          verdadeiramente responsáveis e ajudando profissionais a fazer escolhas
-          conscientes. <br />
-          Buscamos um futuro onde trabalhar dignamente seja a norma, não a
-          exceção.<br />
-        </h2>
-        <button id="validacao_de_empresa" onclick="">Saiba Mais</button>
-      </section>
-      <section id="Quem_Somos">
-        <h2>
-          <strong>Quem Somos ?</strong><br />
-          Somos cinco pessoas que se juntaram com uma ideia meio louca: usar
-          tecnologia <br />para resolver problemas reais do mundo. Nosso projeto
-          rolou através da <br />parceria entre a <strong>Embraer</strong> e o
-          <strong>CESAR School</strong> basicamente, pegamos o DNA de <br />
-          inovação de quem bota avião no ar e misturamos com a energia de
-          <br />quem ensina a galera a codar e empreender. <br />
+        <div class="feature-grid">
+            {{ feature_card('Assistencia_Legal', '⚖', 'Assistência Legal Multilíngue', 'Orientação jurídica mais acessível para imigrantes, refugiados e pessoas que enfrentam barreiras de idioma.', 'assistencia_legal', 'Saiba mais', 'green') }}
+            {{ feature_card('Portal_De_Ajuda', '♡', 'Portal de Ajuda Humanitária', 'Conecte-se a ONGs e encontre suporte de acordo com sua necessidade, localização e disponibilidade.', 'portal_de_ajuda', 'Encontrar apoio', 'blue') }}
+            {{ feature_card('Validacao_De_Empresas', '✓', 'Validação de Empresas Éticas', 'Descubra oportunidades em organizações comprometidas com respeito, trabalho digno e inclusão.', 'validacao_de_empresa', 'Ver empresas', 'yellow') }}
+        </div>
 
-          Da Embraer, a gente herdou aquela vibe de "se vai fazer, faz direito"
-          - a mesma <br />dedicação que faz os aviões brasileiros voarem pelo
-          mundo todo. Do CESAR <br />School, trouxemos a pegada mais descolada
-          de pensar fora da caixa e <br />transformar ideias malucas em algo que
-          funciona de verdade. <br />
+        <section id="Quem_Somos" class="about-card" aria-labelledby="about-title">
+            <div class="about-mark" aria-hidden="true">BC</div>
+            <div>
+                <p class="eyebrow">Por trás da ponte</p>
+                <h2 id="about-title">Quem somos?</h2>
+                <p>Somos cinco pessoas que uniram tecnologia e impacto social para criar caminhos mais acessíveis para justiça, ajuda e trabalho digno.</p>
+                <p>Nascemos da parceria entre a <strong>Embraer</strong> e o <strong>CESAR School</strong>, misturando inovação, criatividade e código que funciona para aproximar as pessoas certas na hora certa.</p>
+            </div>
+        </section>
+    </main>
 
-          A parada é simples: queremos que todo mundo tenha acesso às coisas
-          básicas da <br />vida - justiça, ajuda quando precisa e trampo
-          decente. E acreditamos que dá <br />pra fazer isso acontecer criando
-          uma plataforma que conecta as pessoas <br />certas na hora certa.
-          <br />
+    <nav class="app-dock" aria-label="Atalhos da plataforma">
+        <a class="dock-item dock-item--active" href="#top" aria-label="Início"><span aria-hidden="true">⌂</span><small>Início</small></a>
+        <a class="dock-item" href="#Assistencia_Legal" aria-label="Assistência legal"><span aria-hidden="true">⚖</span><small>Justiça</small></a>
+        <a class="dock-item" href="#Portal_De_Ajuda" aria-label="Ajuda humanitária"><span aria-hidden="true">♡</span><small>Ajuda</small></a>
+        <a class="dock-item" href="#Validacao_De_Empresas" aria-label="Empresas éticas"><span aria-hidden="true">✓</span><small>Trabalho</small></a>
+        <a class="dock-item" href="#Quem_Somos" aria-label="Quem somos"><span aria-hidden="true">i</span><small>Sobre</small></a>
+    </nav>
 
-          Somos poucos, mas somos bons. Misturamos energia jovem com
-          experiência, <br />criatividade com organização, sonhos grandes com
-          código que roda. No final <br />das contas, não estamos só construindo
-          um app - estamos criando pontes para <br />um mundo mais conectado e
-          justo.
-        </h2>
-      </section>
-    </aside>
-    <footer>
-      <h3>Responsáveis</h3>
-      <br />
-      <ul>
-        Front-end
-        <li>
-          Pedro Benício Caravlho de Lima <br />
-          Cavalcanti de Oliveira
-        </li>
-        <li>Beatriz Carneiro de Lima</li>
-      </ul>
-      <ul>
-        Back-end
-        <li>Amy Orquídea Baia Junqueira</li>
-      </ul>
-      <ul>
-        Designers
-        <li>Maria Eduarda de Souza Silva</li>
-        <li>Sara de Lima e Silva</li>
-      </ul>
-    </footer>
-
+    {{ site_footer() }}
     <script src="/static/script_Pagina_Principal.js"></script>
-  </body>
+    <script src="/static/theme.js"></script>
+</body>
 </html>

@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,54 +6,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Assistência Legal Multilíngue</title>
     <link rel="stylesheet" href="/static/style_Assistencia_Legal.css">
+    <link rel="stylesheet" href="/static/global.css">
 </head>
-<body>
-     <header>
-        <img src="/static/img/Spring_20250724_073124_0000.png" alt="Logo" >
-          <div class="links">
-        <a href="#Assistencia_Legal">Assistência Legal Multilíngue</a>
-        <a href="#Portal_De_Ajuda">Portal de Ajuda Humanitária(ONG'S)</a>
-        <a href="#Validacao_De_Empresas">Validação de Empresas Éticas</a>
-        <a href="#Quem_Somos">Quem somos ?</a>
-          </div>
+<body class="service-page assistencia-page">
+    <header class="app-header">
+        <a class="brand" href="/" aria-label="Bridge Connect - início"><img src="/static/img/Spring_20250724_073124_0000.png" alt="Logo Bridge Connect"><span>Bridge Connect</span></a>
+          <nav class="top-nav" aria-label="Navegação principal">
+        <a href="/">Página Principal</a>
+                <a href="/portal/help">Ajuda Humanitária</a>
+                <a href="/empresas">Empresas Éticas</a>
+                    </nav>
 
-        <div class="botoes"> 
-            <a href="/cadastro/usuario" target="_blank"><button class="criarconta">CRIAR CONTA</button></a>
-          <a href="login.html"target="_blank"><button class="entrar">ENTRAR</button></a> 
+                <div class="header-actions"> 
+                        <a class="header-login" href="/login">Entrar</a>
+                        <a class="header-signup" href="/cadastro/usuario">Criar conta</a>
         </div>
 
     </header>
 
-    <aside>
-         <section id="SaibaMais_AssistenciaLegal">
-            <h2><strong>Importância:</strong> <br> Pemite o acesso à justiça para pessoas que <br>
-                falam diferentes idiomas, especialmente imigrantes, refugiados e populações marginalizadas. <br>
-                <strong>Funcionamento :</strong><br> Utiliza inteligência artificial e tradução <br>
-                automática para oferecer orientações legais básicas em vários idiomas. Pode ajudar com <br>
-                dúvidas sobre direitos trabalhistas, moradia, documentação e acesso a serviços públicos.
-                 </h2 >
-            <button id="Cadastrar_de_advogados" onclick="">Cadastrar Advogados</button>
-            <button id="listar" onclick="">Lista de Advogados</button>
-            <button id="listar2" onclick="">Lista de Clientes</button>
-            <button id="Voltar" onclick="">Voltar para página inicial</button>
-        </section>
-    </aside>
+    <main class="service-main">
+        <section class="service-hero service-hero--green" aria-labelledby="assistencia-title"><div><p class="eyebrow">Justiça acessível para todos</p><h1 id="assistencia-title">Assistência Legal Multilíngue</h1><p>Orientação jurídica básica em vários idiomas para que cada pessoa compreenda seus direitos e saiba como protegê-los.</p></div><div class="service-symbol" aria-hidden="true">⚖</div></section>
+        <section id="SaibaMais_AssistenciaLegal" class="service-content" aria-labelledby="assistencia-details"><div class="service-copy"><p class="eyebrow">Como funciona</p><h2 id="assistencia-details">Informação que abre caminhos.</h2><p><strong>Importância:</strong> permite o acesso à justiça para pessoas que falam diferentes idiomas, especialmente imigrantes, refugiados e populações marginalizadas.</p><p><strong>Funcionamento:</strong> utiliza inteligência artificial e tradução automática para oferecer orientações legais básicas sobre direitos trabalhistas, moradia, documentação e serviços públicos.</p></div><div class="service-actions"><button id="Cadastrar_de_advogados" type="button">Cadastrar advogados <span aria-hidden="true">&rarr;</span></button><button id="listar" type="button">Lista de advogados <span aria-hidden="true">&rarr;</span></button><button id="listar2" type="button">Lista de clientes <span aria-hidden="true">&rarr;</span></button><button id="Voltar" type="button" class="secondary-action">Voltar para página principal</button></div></section>
+    </main>
     
-    <footer>
-        <h3>Responsáveis</h3><br>
-        <ul>Front-end
-            <li>Pedro Benício Caravlho de Lima <br>
-                Cavalcanti de Oliveira</li>
-            <li>Beatriz Carneiro de Lima</li>
-        </ul>
-        <ul>Back-end
-            <li>Amy Orquídea Baia Junqueira</li>
-        </ul>
-        <ul>Designers
-            <li>Maria Eduarda de Souza Silva</li>
-            <li>Sara de Lima e Silva</li>
-        </ul>
-    </footer>
+    <nav class="app-dock" aria-label="Atalhos da plataforma"><a class="dock-item" href="/"><span aria-hidden="true">⌂</span><small>Início</small></a><a class="dock-item dock-item--active" href="/assistencia"><span aria-hidden="true">⚖</span><small>Justiça</small></a><a class="dock-item" href="/portal/help"><span aria-hidden="true">♡</span><small>Ajuda</small></a><a class="dock-item" href="/empresas"><span aria-hidden="true">✓</span><small>Trabalho</small></a></nav>
+    <footer class="service-footer"><p class="eyebrow">Bridge Connect</p><h2>Conexões que transformam</h2></footer>
     <script src="/static/script_Assistencia_Legal.js"></script>
+    <script src="/static/theme.js"></script>
 </body>
 </html>

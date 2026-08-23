@@ -1,0 +1,24 @@
+{% macro feature_card(id, icon, title, text, button_id, button_label, tone) %}
+<section id="{{ id }}" class="feature-card feature-card--{{ tone }}">
+    <div class="card-icon" aria-hidden="true">{{ icon }}</div>
+    <div class="card-copy">
+        <p class="card-kicker">Bridge Connect</p>
+        <h2>{{ title }}</h2>
+        <p>{{ text }}</p>
+    </div>
+    <button id="{{ button_id }}" type="button">{{ button_label }} <span aria-hidden="true">&rarr;</span></button>
+</section>
+{% endmacro %}
+
+{% macro site_footer() %}
+<footer>
+    <div class="footer-heading">
+        <p class="card-kicker">Nossa equipe</p>
+        <h2>Responsáveis pelo Bridge Connect</h2>
+    </div>
+    <div class="footer-team">
+        <div><strong>Back-end</strong><a href="https://github.com/Amy-Orquidea/Amy-Orquidea" target="_blank" rel="noopener noreferrer">Amy Orquídea</a></div>
+        <div><strong>Design e Front-end</strong><a href="https://github.com/PedroB1603" target="_blank" rel="noopener noreferrer">Pedro Benício Carvalho de Lima Cavalcanti de Oliveira</a></div>
+    </div>
+</footer>
+{% endmacro %}

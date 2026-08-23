@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar | Bridge Connect</title>
+    <link rel="stylesheet" href="/static/global.css">
+</head>
+<body>
+    <header>
+        <img src="/static/img/Spring_20250724_073124_0000.png" alt="Logo Bridge Connect">
+        <div class="links">
+            <a href="/">Início</a>
+            <a href="/">Página Principal</a>
+            <a href="/portal/help">Ajuda Humanitária</a>
+            <a href="/empresas">Empresas Éticas</a>
+        </div>
+    </header>
+
+    <main class="conteudo">
+        <h1>Entrar</h1>
+        {% if erro %}
+        <p role="alert">{{ erro }}</p>
+        {% endif %}
+        <form method="POST">
+            <label for="email">E-mail</label>
+            <input id="email" type="email" name="email" required>
+            <label for="senha">Senha</label>
+            <input id="senha" type="password" name="senha" required>
+            <button type="submit">Entrar</button>
+        </form>
+    </main>
+
+    <script src="/static/theme.js"></script>
+
+    <footer>
+        <h3>Bridge Connect</h3>
+        <p>Conectando pessoas a oportunidades, apoio e justiça.</p>
+    </footer>
+</body>
+</html>

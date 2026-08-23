@@ -1,60 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portal de Ajuda Humanitária</title><link rel="stylesheet" href="../static/style_Portal_De_Ajuda.css">
+    <title>Portal de Ajuda | Bridge Connect</title>
+    <link rel="stylesheet" href="../static/style_Portal_De_Ajuda.css">
+    <link rel="stylesheet" href="/static/global.css">
 </head>
-<body>
-     <header>
-        <img src="/static/img/Spring_20250724_073124_0000.png " alt="Logo" >
-          <div class="links">
-        <a href="#Assistencia_Legal">Assistência Legal Multilíngue</a>
-        <a href="#Portal_De_Ajuda">Portal de Ajuda Humanitária(ONG'S)</a>
-        <a href="#Validacao_De_Empresas">Validação de Empresas Éticas</a>
-        <a href="#Quem_Somos">Quem somos ?</a>
-      </div>
-
-        <div class="botoes"> 
-            <a href="/cadastro/usuario.html"target="_blank"><button class="criarconta">CRIAR CONTA</button></a>
-        </div>
-
+<body class="service-page portal-page">
+    <header class="app-header">
+        <a class="brand" href="/" aria-label="Bridge Connect - início"><img src="/static/img/Spring_20250724_073124_0000.png" alt="Logo Bridge Connect"><span>Bridge Connect</span></a>
+        <nav class="top-nav" aria-label="Navegação principal"><a href="/">Página Principal</a><a href="/assistencia">Assistência Legal</a><a href="/empresas">Empresas Éticas</a></nav>
+        <div class="header-actions"><a class="header-login" href="/login">Entrar</a><a class="header-signup" href="/cadastro/usuario">Criar conta</a></div>
     </header>
-
-    <aside>
-         <section id="SaibaMais_PortalDeAjuda">
-            <h2><strong>Importância:</strong> <br>Facilita a conexão entre pessoas em situação de <br>
-                vulnerabilidade e organizações que oferecem suporte, como alimentação, abrigo, <br>
-                assistência jurídica ou capacitação profissional. <br>
-                <strong>Funcionamento :</strong><br> Reúne e organiza dados geográficos <br>
-                 e temáticos de ONGs ativas na região do usuário. Um sistema de filtragem  <br>
-                 permite buscar por tipo de ajuda, localização e disponibilidade.
-                 </h2 >
-            <button id="CadastroONG" onclick="">Cadastrar ONG'S</button>
-            <button id="VerONG" onclick="">Ver ONG'S</button>
-            <button id="Voltar" onclick="">Voltar para página inicial</button>
-
-        </section>
-        <div class="map-container">
-            <img src="/static/img/Médecins Sans Frontières.png " alt="Map showing locations of NGOs" style="border-radius: 10px; margin-top: 20px;">
-        </div>
-    </aside>
-    
-    <footer>
-        <h3>Responsáveis</h3><br>
-        <ul>Front-end
-            <li>Pedro Benício Caravlho de Lima <br>
-                Cavalcanti de Oliveira</li>
-            <li>Beatriz Carneiro de Lima</li>
-        </ul>
-        <ul>Back-end
-            <li>Amy Orquídea Baia Junqueira</li>
-        </ul>
-        <ul>Designers
-            <li>Maria Eduarda de Souza Silva</li>
-            <li>Sara de Lima e Silva</li>
-        </ul>
-    </footer>
+    <main class="service-main">
+        <section class="service-hero service-hero--blue" aria-labelledby="portal-title"><div><p class="eyebrow">Apoio perto de você</p><h1 id="portal-title">Portal de Ajuda Humanitária</h1><p>Encontre organizações e iniciativas que oferecem suporte para cada necessidade.</p></div><div class="service-symbol" aria-hidden="true">♡</div></section>
+        <section id="SaibaMais_PortalDeAjuda" class="service-content" aria-labelledby="portal-details"><div class="service-copy"><p class="eyebrow">Uma rede de solidariedade</p><h2 id="portal-details">Ajuda certa, no momento certo.</h2><p><strong>Importância:</strong> facilita a conexão entre pessoas em situação de vulnerabilidade e organizações que oferecem alimentação, abrigo, assistência jurídica ou capacitação profissional.</p><p><strong>Funcionamento:</strong> reúne dados geográficos e temáticos de ONGs ativas. Filtros ajudam a buscar por tipo de ajuda, localização e disponibilidade.</p></div><div class="service-actions"><button id="CadastroONG" type="button">Cadastrar ONG's <span aria-hidden="true">&rarr;</span></button><button id="VerONG" type="button">Ver ONG's <span aria-hidden="true">&rarr;</span></button><button id="Voltar" type="button" class="secondary-action">Voltar para página principal</button></div></section>
+        <div class="service-map map-container"><img src="/static/img/Médecins Sans Frontières.png" alt="Mapa ilustrativo de locais de ajuda humanitária"></div>
+    </main>
+    <nav class="app-dock" aria-label="Atalhos da plataforma"><a class="dock-item" href="/"><span aria-hidden="true">⌂</span><small>Início</small></a><a class="dock-item" href="/assistencia"><span aria-hidden="true">⚖</span><small>Justiça</small></a><a class="dock-item dock-item--active" href="/portal/help"><span aria-hidden="true">♡</span><small>Ajuda</small></a><a class="dock-item" href="/empresas"><span aria-hidden="true">✓</span><small>Trabalho</small></a></nav>
+    <footer class="service-footer"><p class="eyebrow">Bridge Connect</p><h2>Conexões que transformam</h2></footer>
     <script src="/static/script_Portal_De_Ajuda.js"></script>
+    <script src="/static/theme.js"></script>
 </body>
 </html>
